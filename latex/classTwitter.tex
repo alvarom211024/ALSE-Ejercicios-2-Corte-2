@@ -1,0 +1,71 @@
+\doxysection{Twitter Class Reference}
+\hypertarget{classTwitter}{}\label{classTwitter}\index{Twitter@{Twitter}}
+
+
+Implementa una versión simplificada de \doxylink{classTwitter}{Twitter}.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classTwitter_a6a98a19ea96b285f62691b4e233100bf}\label{classTwitter_a6a98a19ea96b285f62691b4e233100bf} 
+{\bfseries Twitter} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase \doxylink{classTwitter}{Twitter}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classTwitter_a0f7ac48efbc6a341f56fd1b892fcc379}{post\+Tweet}} (int user\+Id, int tweet\+Id)
+\begin{DoxyCompactList}\small\item\em Publica un tweet. \end{DoxyCompactList}\item 
+vector$<$ int $>$ \mbox{\hyperlink{classTwitter_a089967d2c3977ce230697a2783551849}{get\+News\+Feed}} (int user\+Id)
+\begin{DoxyCompactList}\small\item\em Obtiene los 10 tweets más recientes del feed. \end{DoxyCompactList}\item 
+\Hypertarget{classTwitter_a74debe4c3f4773adc6253908decdcff0}\label{classTwitter_a74debe4c3f4773adc6253908decdcff0} 
+void {\bfseries follow} (int follower\+Id, int followee\+Id)
+\begin{DoxyCompactList}\small\item\em Permite seguir a otro usuario. \end{DoxyCompactList}\item 
+\Hypertarget{classTwitter_a6d191458dd669fe2a1753678bf829655}\label{classTwitter_a6d191458dd669fe2a1753678bf829655} 
+void {\bfseries unfollow} (int follower\+Id, int followee\+Id)
+\begin{DoxyCompactList}\small\item\em Deja de seguir a un usuario. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Implementa una versión simplificada de \doxylink{classTwitter}{Twitter}. 
+
+Permite publicar tweets, seguir usuarios y obtener un feed de noticias con los 10 tweets más recientes. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classTwitter_a089967d2c3977ce230697a2783551849}\label{classTwitter_a089967d2c3977ce230697a2783551849} 
+\index{Twitter@{Twitter}!getNewsFeed@{getNewsFeed}}
+\index{getNewsFeed@{getNewsFeed}!Twitter@{Twitter}}
+\doxysubsubsection{\texorpdfstring{getNewsFeed()}{getNewsFeed()}}
+{\footnotesize\ttfamily vector$<$ int $>$ Twitter\+::get\+News\+Feed (\begin{DoxyParamCaption}\item[{int}]{user\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Obtiene los 10 tweets más recientes del feed. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em user\+Id} & ID del usuario \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Vector con los IDs de los tweets 
+\end{DoxyReturn}
+\Hypertarget{classTwitter_a0f7ac48efbc6a341f56fd1b892fcc379}\label{classTwitter_a0f7ac48efbc6a341f56fd1b892fcc379} 
+\index{Twitter@{Twitter}!postTweet@{postTweet}}
+\index{postTweet@{postTweet}!Twitter@{Twitter}}
+\doxysubsubsection{\texorpdfstring{postTweet()}{postTweet()}}
+{\footnotesize\ttfamily void Twitter\+::post\+Tweet (\begin{DoxyParamCaption}\item[{int}]{user\+Id,  }\item[{int}]{tweet\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Publica un tweet. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em user\+Id} & ID del usuario \\
+\hline
+{\em tweet\+Id} & ID del tweet \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+leetcode/twitter.\+cpp\end{DoxyCompactItemize}

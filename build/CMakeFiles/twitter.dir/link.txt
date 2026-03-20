@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/twitter.dir/leetcode/twitter.cpp.o -o twitter 

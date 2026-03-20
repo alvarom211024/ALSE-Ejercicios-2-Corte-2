@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/robot.dir/exercism/robot_simulator.cpp.o -o robot 

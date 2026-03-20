@@ -1,0 +1,6 @@
+/home/aitom/ALSE/Ejercicios2_corte2/build/CMakeFiles/twitter.dir
+/home/aitom/ALSE/Ejercicios2_corte2/build/CMakeFiles/spreadsheet.dir
+/home/aitom/ALSE/Ejercicios2_corte2/build/CMakeFiles/robot.dir
+/home/aitom/ALSE/Ejercicios2_corte2/build/CMakeFiles/queen.dir
+/home/aitom/ALSE/Ejercicios2_corte2/build/CMakeFiles/edit_cache.dir
+/home/aitom/ALSE/Ejercicios2_corte2/build/CMakeFiles/rebuild_cache.dir

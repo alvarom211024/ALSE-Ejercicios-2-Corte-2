@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/queen.dir/exercism/queen_attack.cpp.o -o queen 
